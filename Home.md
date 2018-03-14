@@ -1,8 +1,11 @@
-Welcome to the doc1 wiki!
+충주
+
+마트명: 교육_welfare
+자료를 메일로 하나씩 보내 드립니다.
 
 [쉽게배우는R데이터분석](https://github.com/youngwoos/Doit_R/#start_r)
 
 
-    ㅇ
+    ㅇ~
      ~
     ㅇ~
