@@ -9,7 +9,7 @@ https://tensorflow.blog/tag/recommender-system/
   
 ■ tensorflow-subreddit-recommender-system  
 https://www.kaggle.com/gauthierhaas/tensorflow-subreddit-recommender-system  
-
+https://github.com/cole-maclean/MAI-CI/blob/master/README.md  
 
 In the end, I would like to mention that along with GraphLab, you can also use some other open source python packages like the following:
 
