@@ -3,3 +3,12 @@ https://www.analyticsvidhya.com/blog/2016/06/quick-guide-build-recommendation-en
 
 ■ graphlab  
 https://www.analyticsvidhya.com/blog/2015/12/started-graphlab-python/  
+
+
+In the end, I would like to mention that along with GraphLab, you can also use some other open source python packages like the following:
+
+Crab.
+Surprise
+Python Recsys
+MRec
+ 
