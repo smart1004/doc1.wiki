@@ -1,6 +1,9 @@
 -next-word-predictor  
 https://towardsdatascience.com/building-a-next-word-predictor-in-tensorflow-e7e681d4f03f  
 
+
+https://medium.com/@curiousily/making-a-predictive-keyboard-using-recurrent-neural-networks-tensorflow-for-hackers-part-v-3f238d824218  
+
 ■ text-mining  
 https://www.lucypark.kr/courses/2015-dm/text-mining.html  
   
