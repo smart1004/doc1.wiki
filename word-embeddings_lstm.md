@@ -15,3 +15,12 @@ https://github.com/nadbordrozd/blog_stuff/blob/master/classification_w2v/benchma
 
 ■ counting-word  
 https://code.tutsplus.com/ko/tutorials/counting-word-frequency-in-a-file-using-python--cms-25965  
+
+
+https://blog.paperspace.com/recurrent-neural-networks-part-1-2/  
+Further reading
+
+Experimenting with text generation. Deep writing blog  
+Natural Language Understanding with Distributed Representation. Kyunghyun Cho. New York University, 2015. Lecture Note for DS-GA 3001  
+The Unreasonable Effectiveness of Recurrent Neural Networks. Link  
+Understanding LSTM Networks. Link  
