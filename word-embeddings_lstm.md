@@ -1,4 +1,7 @@
--next-word-predictor  
+■ display-deep-learning-model-training-history-in-keras  
+https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/  
+
+■  next-word-predictor  
 https://towardsdatascience.com/building-a-next-word-predictor-in-tensorflow-e7e681d4f03f  
 
 
