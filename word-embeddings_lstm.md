@@ -1,3 +1,6 @@
+-next-word-predictor  
+https://towardsdatascience.com/building-a-next-word-predictor-in-tensorflow-e7e681d4f03f  
+
 ■ text-mining  
 https://www.lucypark.kr/courses/2015-dm/text-mining.html  
   
