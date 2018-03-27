@@ -1,5 +1,7 @@
 충주
 
+https://docs.python.org/3.5/  
+
 마트명: 교육_welfare
 자료를 메일로 하나씩 보내 드립니다.
 
