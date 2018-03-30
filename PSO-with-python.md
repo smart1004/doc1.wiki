@@ -1,3 +1,4 @@
+particle swarm optimization machine learning in python  
 
 pyswarm
 https://pypi.python.org/pypi/pyswarm/0.6  
