@@ -1,6 +1,6 @@
 
-install-tensorflow
-https://github.com/smart1004/learn_src/wiki/install-tensorflow
+install-tensorflow  
+https://github.com/smart1004/learn_src/wiki/install-tensorflow  
 
 
 
