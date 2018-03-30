@@ -9,6 +9,7 @@ https://www.youtube.com/watch?v=H03OQR8Ne-E
 
 @@pyswarms
 https://pyswarms.readthedocs.io/en/latest/installation.html
+https://github.com/ljvmiranda921/pyswarms
 
 
 http://yarpiz.com/463/ypea127-python-implementation-particle-swarm-optimization-pso  
