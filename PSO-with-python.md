@@ -1,4 +1,7 @@
 
+pyswarm
+https://pypi.python.org/pypi/pyswarm/0.6  
+
 http://yarpiz.com/463/ypea127-python-implementation-particle-swarm-optimization-pso  
 
 https://nathanrooy.github.io/posts/2016-08-17/simple-particle-swarm-optimization-with-python/  
@@ -7,3 +10,4 @@ https://nathanrooy.github.io/posts/2016-08-17/simple-particle-swarm-optimization
 http://yarpiz.com/440/ytea101-particle-swarm-optimization-pso-in-matlab-video-tutorial  
 
 
+https://pypi.python.org  
