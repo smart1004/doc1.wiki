@@ -1,3 +1,5 @@
+python swarm implementation  
+
 particle swarm optimization machine learning in python  
 
 pyswarm
