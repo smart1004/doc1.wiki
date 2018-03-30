@@ -10,6 +10,7 @@ C:\home\pd255922\.jupyter\custom\custom.css
 그 아래에 custom.css 라는 텍스트 파일을 만든다니다. 
 
 .CodeMirror pre {font-family: Arial; font-size: 14pt; line-height: 140%;}  
+.CodeMirror pre {font-family: D2Coding; font-size: 13pt; line-height: 140%;}
 
 
 ---------------
