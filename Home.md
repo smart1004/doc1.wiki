@@ -2,6 +2,8 @@
 install-tensorflow  
 https://github.com/smart1004/learn_src/wiki/install-tensorflow  
 
+readthedocs  
+https://docs.readthedocs.io/en/latest/getting_started.html  
 
 
 
