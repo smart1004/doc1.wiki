@@ -4,6 +4,8 @@ particle swarm optimization machine learning in python
 
 pyswarm
 https://pypi.python.org/pypi/pyswarm/0.6  
+pip install --upgrade pyswarm  
+
 
 http://yarpiz.com/463/ypea127-python-implementation-particle-swarm-optimization-pso  
 
