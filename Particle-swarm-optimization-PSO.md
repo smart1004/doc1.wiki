@@ -34,3 +34,11 @@ Evers G.I. and Ghalia M.B. Regrouping Particle Swarm Optimization: A New Global 
 The hybrid approach is similar to:
 
 Qin J., Yin Y. and Ban X. (2010) A Hybrid of Particle Swarm Optimization and Local Search for Multimodal Functions. Lecture Notes in Computer Science, Volume 6145/2010, 589-596, DOI: 10.1007/978-3-642-13495-1_72
+
+---
+pdf  
+Using particle swarm optimization to search for locally D ... - arXiv  
+https://arxiv.org/pdf/1602.02187  
+이 페이지 번역하기
+J Lukemire 저술 - ‎2016 - ‎관련 학술자료
+2016. 2. 9. - use of particle swarm optimization (PSO) to search for locally D-optimal designs for generalized linear models with ..... The model of interest is logit(µ) = β0 + β1x1 + β2x2 with x1,x2 ∈ [−1,1] and β0,β1,β2 ∼ U(−3,3). Our procedure is to first apply PSO to obtain 1000 designs. The parameters for PSO were.
