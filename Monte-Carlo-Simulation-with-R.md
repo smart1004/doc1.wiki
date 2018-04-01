@@ -8,6 +8,7 @@ https://blog.naver.com/beahey/90063453306
 @@@ Play It Again: Teaching Statistics With Monte Carlo Simulation   
 https://tandfonline.com/doi/full/10.1080/10691898.2016.1246953  
 
+
 ---
 Simulation in r
 
