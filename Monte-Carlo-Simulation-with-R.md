@@ -30,3 +30,16 @@ https://msdn.microsoft.com/ko-kr/magazine/dn890377.aspx
 
 http://learningwithdata.com/python-for-data-mining.html#python-for-data-mining
 
+---
+Monte Carlo Simulation
+
+Monte_Carlo_Simulation
+
+#한글 동영상 강의
+https://www.youtube.com/watch?v=drZt9XLjIRw
+
+https://www.youtube.com/watch?v=Xfdg0xqFjts
+
+iquit-vids
+https://www.youtube.com/watch?v=lcw0Hqmoxvs
+
