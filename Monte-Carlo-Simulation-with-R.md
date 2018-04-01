@@ -5,3 +5,27 @@ https://berkorbay.github.io/fe522/02_Monte_Carlo_Simulation.html
 Monte Carlo Simulation 개념- 한글  
 https://blog.naver.com/beahey/90063453306  
 
+@@@ Play It Again: Teaching Statistics With Monte Carlo Simulation   
+https://tandfonline.com/doi/full/10.1080/10691898.2016.1246953  
+
+---
+Simulation in r
+
+ 
+
+
+Introduction to monte carlo simulations using R
+
+Simulation - Simulating a Linear Model
+
+Logistic Regression variable optimization pso
+
+Logistic Regression variable optimization
+
+Logistic Regression variable optimization pso
+
+https://msdn.microsoft.com/ko-kr/magazine/dn890377.aspx
+
+
+http://learningwithdata.com/python-for-data-mining.html#python-for-data-mining
+
