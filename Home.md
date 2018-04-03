@@ -1,3 +1,6 @@
+Lasso-Regression  
+https://github.com/smart1004/doc1/wiki/Lasso-Regression  
+
 
 install-tensorflow  
 https://github.com/smart1004/learn_src/wiki/install-tensorflow  
