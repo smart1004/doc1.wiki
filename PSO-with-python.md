@@ -2,13 +2,18 @@ python swarm implementation
 
 particle swarm optimization machine learning in python  
 
+https://pypi.python.org/pypi/pyswarm/0.6  
+
+https://laszukdawid.com/2015/03/10/particle-swarm-optimisation-in-python/  
+
 https://blog.avanwyk.com/software-development/python-pso-cipy/  
 
 https://github.com/nathanrooy/Particle-Swarm-Optimization-with-Python  
 
 @@ pyswarm
-https://pypi.python.org/pypi/pyswarm/0.6  
+
 pip install --upgrade pyswarm  
+
 https://www.youtube.com/watch?v=H03OQR8Ne-E  
 
 @@pyswarms
