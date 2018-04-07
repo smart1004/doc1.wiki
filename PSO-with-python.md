@@ -4,6 +4,8 @@ particle swarm optimization machine learning in python
 
 https://pypi.python.org/pypi/pyswarm/0.6  
 
+http://www.turingfinance.com/portfolio-optimization-using-particle-swarm-optimization/  
+
 https://laszukdawid.com/2015/03/10/particle-swarm-optimisation-in-python/  
 
 https://blog.avanwyk.com/software-development/python-pso-cipy/  
