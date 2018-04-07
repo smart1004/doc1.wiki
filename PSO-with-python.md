@@ -1,4 +1,8 @@
 python swarm implementation  
+
+The Algorithm  이해하기 좋음   
+http://mnemstudio.org/particle-swarm-introduction.htm   
+
 https://en.wikipedia.org/wiki/Particle_swarm_optimization
 
 
