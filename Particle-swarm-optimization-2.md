@@ -1,3 +1,7 @@
+Examples  
+https://www.mathworks.com/examples/global-optimization/community/29195-particle-swarm-optimization-simulation  
+
+
 parameter optimization in r
 
 logistic regression 
