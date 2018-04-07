@@ -1,0 +1,1 @@
+http://mnemstudio.org/neural-networks-backpropagation-xor.htm   
