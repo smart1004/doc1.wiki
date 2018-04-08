@@ -12,7 +12,8 @@ MCS는 공차설계, 확률론적 리스크 분석 등 다양한 분야에 활�
 http://egloos.zum.com/yjhyjh/v/33072      
 ■ 엑셀로 만든 것  
 http://hujubkang.tistory.com/entry/%EB%AA%AC%ED%85%8C%EC%B9%B4%EB%A5%BC%EB%A1%9C-%EB%B6%84%EC%84%9D?category=399656  
-
+■ 몬테카를로 방법을 이용한 신제품 최적 설계  
+https://m.blog.naver.com/PostView.nhn?blogId=jiehyunkim&logNo=220609280105&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
 
 미니탭- 한글   
 https://blog.naver.com/jiehyunkim/220460439498  
