@@ -1,3 +1,4 @@
+■ 정의: random number와 확률을 사용해서 문제를 해결하는 기술적 방법을 말한다.   
 
 Monte Carlo Simulation with R  
 https://berkorbay.github.io/fe522/02_Monte_Carlo_Simulation.html   
