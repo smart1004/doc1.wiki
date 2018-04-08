@@ -7,7 +7,8 @@ MCS는 입력 변수의 변동성을 확률분포로 가정하고 모델식 f(x)
 MCS는 공차설계, 확률론적 리스크 분석 등 다양한 분야에 활용되고 있습니다.  
 만약 MCS 분석을 하지 않는다면 양산을 해 보거나, 실험을 실시하여 불량률을 확인해 보아야 할 것입니다.   
 하지만 MCS를 통하여 사전에 불량 가능성을 확인하여 설계 수정 및 사전 조치를 실시할 수 있습니다.  
-■ The MonteCarlo Package with R   
+■ The MonteCarlo Package with R  
+https://cran.r-project.org/web/packages/MonteCarlo/index.html   
 https://www.r-bloggers.com/introducing-the-montecarlo-package/  
 
 ■ 몬테카를로 시뮬레이션으로 품질 수준 높이기  
