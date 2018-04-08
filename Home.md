@@ -1,11 +1,14 @@
-Lasso-Regression  
+■ Particle-swarm-optimization 경욱 정리    
+https://github.com/smart1004/doc1/wiki/Particle-swarm-optimization_%EC%A0%95%EB%A6%AC_ko  
+
+■ Lasso-Regression  
 https://github.com/smart1004/doc1/wiki/Lasso-Regression  
 
 
-install-tensorflow  
+■ install-tensorflow  
 https://github.com/smart1004/learn_src/wiki/install-tensorflow  
 
-readthedocs  
+■ readthedocs  
 https://docs.readthedocs.io/en/latest/getting_started.html  
 
 
