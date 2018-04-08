@@ -11,6 +11,8 @@ MCS는 공차설계, 확률론적 리스크 분석 등 다양한 분야에 활�
 ■ 몬테카를로 시뮬레이션으로 품질 수준 높이기  
 https://blog.naver.com/jiehyunkim/221034133626    
 
+monte carlo simulation in minitab   
+
 ■ 개념- 한글   
 http://egloos.zum.com/yjhyjh/v/33072      
 ■ 엑셀로 만든 것  
