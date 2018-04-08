@@ -2,6 +2,9 @@
 A Monte Carlo method is a technique that involves using random numbers and probability to solve problems.    
 The term Monte Carlo Method was coined by S. Ulam and Nicholas Metropolis in reference to games of chance, a popular attraction in Monte Carlo, Monaco (Hoffman, 1998; Metropolis and Ulam, 1949).    
 
+미니탭- 한글   
+https://blog.naver.com/jiehyunkim/220460439498  
+
 Monte Carlo Simulation with R  
 https://berkorbay.github.io/fe522/02_Monte_Carlo_Simulation.html   
 
