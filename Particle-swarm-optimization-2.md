@@ -1,6 +1,8 @@
 Examples  
 https://www.mathworks.com/examples/global-optimization/community/29195-particle-swarm-optimization-simulation  
 
+https://rosettacode.org/wiki/Particle_Swarm_Optimization  
+
 
 parameter optimization in r
 
