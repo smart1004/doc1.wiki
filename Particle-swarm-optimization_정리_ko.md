@@ -5,9 +5,9 @@ http://fistpark.tistory.com/23
 알고리즘_Pseudo Code
 주어진 Y값의 Range에 대해 Loop를 돈다.  
 
-    For each particle
+    For each value in range(Y값)
     {
-        Initialize particle
+        PSO를 호출하고 최적 X값을 찾아서 저장한다
     }
 
   
