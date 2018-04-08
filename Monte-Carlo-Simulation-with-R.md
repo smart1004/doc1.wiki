@@ -5,6 +5,9 @@ https://berkorbay.github.io/fe522/02_Monte_Carlo_Simulation.html
 Monte Carlo Simulation 개념- 한글  
 https://blog.naver.com/beahey/90063453306  
 
+영어 자료인데 좋음   
+https://www.vertex42.com/ExcelArticles/mc/MonteCarloSimulation.html  
+
 @@@ Play It Again: Teaching Statistics With Monte Carlo Simulation   
 https://tandfonline.com/doi/full/10.1080/10691898.2016.1246953  
 
