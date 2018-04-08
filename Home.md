@@ -1,5 +1,9 @@
-■ Particle-swarm-optimization 경욱 정리    
+■ Particle-swarm-optimization 정리 
 https://github.com/smart1004/doc1/wiki/Particle-swarm-optimization_%EC%A0%95%EB%A6%AC_ko  
+
+■ Monte-Carlo-Simulation 정리 
+https://github.com/smart1004/doc1/wiki/Monte-Carlo-Simulation-with-R  
+
 
 ■ Lasso-Regression  
 https://github.com/smart1004/doc1/wiki/Lasso-Regression  
