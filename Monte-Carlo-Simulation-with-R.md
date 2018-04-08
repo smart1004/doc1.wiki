@@ -1,4 +1,6 @@
 ■ 정의: random number와 확률을 사용해서 문제를 해결하는 기술적 방법을 말한다.   
+A Monte Carlo method is a technique that involves using random numbers and probability to solve problems.    
+The term Monte Carlo Method was coined by S. Ulam and Nicholas Metropolis in reference to games of chance, a popular attraction in Monte Carlo, Monaco (Hoffman, 1998; Metropolis and Ulam, 1949).    
 
 Monte Carlo Simulation with R  
 https://berkorbay.github.io/fe522/02_Monte_Carlo_Simulation.html   
