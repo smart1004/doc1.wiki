@@ -1,6 +1,11 @@
 ■ 정의: random number와 확률을 사용해서 문제를 해결하는 기술적 방법을 말한다.   
 A Monte Carlo method is a technique that involves using random numbers and probability to solve problems.    
 
+몬테카를로 시뮬레이션
+https://www.youtube.com/watch?v=drZt9XLjIRw   
+https://www.youtube.com/watch?v=m9x0jj4_0HE   
+https://www.youtube.com/watch?v=iNdCeot9izs   
+
 ■ 활용  
 MCS 결과, 3이하의 불량률은 7.5% 가 예측됩니다.  
 MCS는 입력 변수의 변동성을 확률분포로 가정하고 모델식 f(x)에 난수를 발생시켜 그 결과인 y를 확률분포로 확인하는 것입니다.
