@@ -1,7 +1,7 @@
 ■ Particle-swarm-optimization 정리  
 https://github.com/smart1004/doc1/wiki/Particle-swarm-optimization_%EC%A0%95%EB%A6%AC_ko  
 
-■ Monte-Carlo-Simulation 정리  
+■ Monte Carlo Simulation 정리  
 https://github.com/smart1004/doc1/wiki/Monte-Carlo-Simulation-with-R  
 
 
