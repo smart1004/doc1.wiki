@@ -1,6 +1,6 @@
 ■ R Shiny  
-https://www.inflearn.com/course-status-2/
-d3 chart
+https://www.inflearn.com/course-status-2/  
+d3 chart  
 
 ■ Particle-swarm-optimization 정리  
 https://github.com/smart1004/doc1/wiki/Particle-swarm-optimization_%EC%A0%95%EB%A6%AC_ko  
