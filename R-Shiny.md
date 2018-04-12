@@ -24,5 +24,6 @@ http://www.fastcampus.co.kr/data_camp_dabrp/
 An Overview of Patent Analytics Tools  
 https://www.pauloldham.net/overview-open-tools/  
 
-
+When would you pick R Shiny as your data visualization tool over Tableau?   
+https://www.quora.com/When-would-you-pick-R-Shiny-as-your-data-visualization-tool-over-Tableau   
 
