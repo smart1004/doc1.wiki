@@ -21,6 +21,8 @@ https://blogs.msdn.microsoft.com/mlserver/2017/03/10/r-server-and-shiny/
 ㅇ데이터 분석을 위한 중급 R 프로그래밍 CAMP   
 http://www.fastcampus.co.kr/data_camp_dabrp/   
 
+An Overview of Patent Analytics Tools  
+https://www.pauloldham.net/overview-open-tools/  
 
 
 
