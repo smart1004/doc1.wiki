@@ -8,3 +8,7 @@ shiny1.pdf : R과 Shiny를 이용한 Web Application 제작(I)
 shiny2.pdf : R과 Shiny를 이용한 Web Application 제작 (II)
 Shiny3.pdf : RStudio addin 제작
 Shiny4.pdf : Shiny module
+
+R Shiny weakness
+
+What are some of the strengths and weaknesses of R Shiny, Tableau, and Domo.
