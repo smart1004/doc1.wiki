@@ -13,7 +13,10 @@ R Shiny weakness
 
 What are some of the strengths and weaknesses of R Shiny, Tableau, and Domo.
 
-Microsoft Machine Learning Server R Server and Shiny   
+ㅇMicrosoft Machine Learning Server R Server and Shiny   
 https://blogs.msdn.microsoft.com/mlserver/2017/03/10/r-server-and-shiny/  
+
+ㅇ데이터 분석을 위한 중급 R 프로그래밍 CAMP   
+http://www.fastcampus.co.kr/data_camp_dabrp/   
 
 
