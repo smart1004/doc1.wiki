@@ -1,3 +1,10 @@
 R Shiny
 퀵가이드    
 https://www.inflearn.com/course-status-2/  
+
+R Shiny, 웹 기반의 Real time Visualization 제작   
+https://github.com/cardiomoon/shinyLecture2  
+shiny1.pdf : R과 Shiny를 이용한 Web Application 제작(I)
+shiny2.pdf : R과 Shiny를 이용한 Web Application 제작 (II)
+Shiny3.pdf : RStudio addin 제작
+Shiny4.pdf : Shiny module
