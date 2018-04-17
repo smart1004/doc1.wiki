@@ -1,4 +1,7 @@
-https://vdi.posco.co.kr/WI/index.aspx?ReturnUrl=%2fWI%2fmain.aspx
+https://vdi.posco.co.kr/WI/index.aspx?ReturnUrl=%2fWI%2fmain.aspx   
+
+http://hunkim.github.io/ml/   
+
 Linear Model, Ridge, Lasso, Elasticnet
 
 ■ R Shiny    
