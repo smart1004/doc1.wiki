@@ -1,5 +1,5 @@
 https://vdi.posco.co.kr/WI/index.aspx?ReturnUrl=%2fWI%2fmain.aspx
-
+Linear Model, Ridge, Lasso, Elasticnet
 
 ■ R Shiny    
 https://github.com/smart1004/doc1/wiki/R-Shiny   
