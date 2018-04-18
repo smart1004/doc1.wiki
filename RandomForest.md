@@ -1,7 +1,8 @@
 ★★★★
 http://3months.tistory.com/236   
+http://rstatistics.tistory.com/22    
 
-http://www.devtimes.com/196
+http://www.devtimes.com/196   
 RandomForest 장점   
 
 랜덤포레스트 (RandomForest)
