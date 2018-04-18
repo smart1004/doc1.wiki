@@ -2,6 +2,7 @@ http://www.devtimes.com/196
 RandomForest 장점   
 
 랜덤포레스트 (RandomForest)
+Multinomial Logistic Regression이란 y의 범주가 3개 이상(multi)이며 명목형(nomial)일 때 사용하는 로지스틱 회귀분석이다.  
  
 랜덤포레스트는 디시전트리를 이용해 만들어진 알고리즘입니다.
 랜덤포레스트는 분류, 회귀 분석 등에 사용되는 앙상블 학습 방법의 일종으로, 
