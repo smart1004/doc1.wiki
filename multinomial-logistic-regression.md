@@ -1,0 +1,1 @@
+https://www.analyticsvidhya.com/blog/2016/02/multinomial-ordinal-logistic-regression/      
