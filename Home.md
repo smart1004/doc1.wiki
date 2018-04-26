@@ -1,3 +1,6 @@
+wb실습자료
+https://github.com/smart1004/doc1/blob/master/%EC%8B%A4%EC%8A%B5%EC%9E%90%EB%A3%8C_%EC%88%98%EC%B9%98_%EB%B6%84%EB%A5%98.zip   
+
 https://vdi.posco.co.kr/WI/index.aspx?ReturnUrl=%2fWI%2fmain.aspx   
 
 http://hunkim.github.io/ml/   
