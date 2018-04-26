@@ -1,8 +1,8 @@
 wb실습자료   
 https://github.com/smart1004/doc1/blob/master/%EC%8B%A4%EC%8A%B5%EC%9E%90%EB%A3%8C_%EC%88%98%EC%B9%98_%EB%B6%84%EB%A5%98.zip   
-https://github.com/smart1004/doc1/wiki/welfare_%EA%B5%90%EC%9C%A1_-csv   
 
-마트명: 교육_welfare
+마트명: 교육_welfare   
+https://github.com/smart1004/doc1/wiki/welfare_%EA%B5%90%EC%9C%A1_-csv   
 자료를 메일로 하나씩 보내 드립니다.
 
 [쉽게배우는R데이터분석](https://github.com/youngwoos/Doit_R/#start_r)
