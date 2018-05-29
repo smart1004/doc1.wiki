@@ -1,3 +1,6 @@
+■  Which machine learning algorithm should I use?   
+https://www.datasciencecentral.com/profiles/blogs/which-machine-learning-algorithm-should-i-use    
+
 ■ select Large data big data in python   
 https://github.com/smart1004/doc1/wiki/select-Large-data-big-data-in-python    
 
