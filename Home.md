@@ -1,3 +1,6 @@
+■ plot-IN-R    
+https://github.com/smart1004/doc1/wiki/plot-IN-R-%EA%B7%B8%EB%9E%98%ED%94%84
+
 ■ sas elearning    
 https://support.sas.com/edu/elearning.html?ctry=us&productType=library   
 
